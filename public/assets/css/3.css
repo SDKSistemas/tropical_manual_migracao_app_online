@@ -1,0 +1,66 @@
+/* Corpo da Página 1 */
+div #app { margin: 10px; }
+
+/* Lista de Produtos */
+
+div #tbpedidos, 
+div #tbsaborespedido { margin: 10px; text-align: center; width: 700px; }
+
+div #frmaction,
+div #frmactionitempedido {width: 500px; font-size: 12px; }
+
+div #frmnovopedido form { margin: 10px; text-align: center; width: 100%; display: block; height: 410px;}
+div #frmnovopedido input,
+div #frmnovopedido label {display: inline-block;}
+
+div #frmnovopedido form #bloco1,
+div #frmnovopedido form #bloco2 { margin: 10px; display: inline-block; float: left;width: 400px;}
+
+div table#produtoselect { margin: 10px; width: 600px; text-align: center;}
+
+#novoProdutoButton {
+  padding: 10px;
+  background-color: black;
+	color: white;
+  display: inline-block;
+}
+
+/* Controle de Visibilidade */
+
+/* Lista de Pedidos*/
+div #tbpedidos,
+div #frmaction,
+div #tbprodutoselect {display: block;}
+
+/*Lista de Clientes*/
+div #tbclientes,
+div #frmactioncliente {display: none;}
+
+/*Lista de Produtos*/
+div #tbproduto,
+div #frmactionproduto {display: none;}
+
+/*Lista de Sabores*/
+#sabores {display: none;}
+
+/*Criar Novo Pedido*/
+#frmnovopedido,
+#frmactionitempedido,
+#tbsaborespedido {display: none;}
+
+/* Tela de Impressão */
+#imprimir {display: none;}
+
+#imprimir p {font-weight: bold;}
+#imprimir p > span {font-weight: normal;}
+#imprimir .print_esquerda,
+#imprimir .print_direita {float: left; width: 450px; height: 200px;}
+
+
+#update_valor_minimo { 
+  color: blue;
+  font-size: 10px;
+  float: right;
+  margin-top: 10px; 
+  cursor: pointer;
+}

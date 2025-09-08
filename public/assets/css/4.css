@@ -1,0 +1,16 @@
+
+#box-rotas_origem h1,
+#box-rotas_origem h2,
+#box-rotas_origem h3,
+#box-rotas_origem h4,
+#box-rotas_origem h5,
+#box-rotas_origem h6 { margin-top: 30px;}
+
+#box-rotas_origem #box-btn-origem{ height: 66px;}
+#box-rotas_origem #box-btn-origem button { margin-top: 29px; }
+#box-rotas_origem input#nome_origem { width: 300px; }
+
+#box-rotas_valor{ margin-top: 30px;}
+
+#box-rotas_valor-incluir { display: none; }
+#box-rotas_valor-incluir form { width: 60%; }

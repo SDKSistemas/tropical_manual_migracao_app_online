@@ -1,0 +1,16 @@
+/* Corpo da Página 1 */
+div #app { margin: 10px; }
+
+/* Visões do Sistema */
+div #produtos { display: block; }
+div #sabores,
+div #sabores_elementos { display: none; }
+
+/* Tabelas */
+div #tbsabores,
+div #tbproduto { margin: 10px; text-align: center; width: 500px; }
+
+/* Forms de Gerenciamento (Alterar, Excluir)*/
+div #frmaction,
+div #frmprodsel,
+div #frmupdatesabores { width: 500px; display: block; }

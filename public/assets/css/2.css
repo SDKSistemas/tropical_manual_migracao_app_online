@@ -1,0 +1,18 @@
+/* Corpo da Página 1 */
+div #app { margin: 10px; }
+
+/* Lista de Produtos */
+
+div #tbclientes { margin: 10px; text-align: center;  }
+div #dialog-form-cliente { display: none; }
+div #frmaction { display: block; }
+div #frmaction form { float: left; }
+
+div #frmaction div#box-page-number { float: left; margin-left: 10px; }
+div #frmaction div#box-page-number #input-page-number { 
+    display: inline;
+    height: 25px;
+    width: 75px; 
+}
+div #frmaction div#box-page-number #button-page-number { display: inline;}
+

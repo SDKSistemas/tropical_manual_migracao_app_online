@@ -1,0 +1,51 @@
+body {			
+	background-image: url("../../assets/image/background_tropical_pages.png");
+	background-repeat: no-repeat;
+	background-position: left top;
+	height: 100%;
+}
+
+div #user {
+	height: 60px;
+	float: right;
+	margin: 0 20px;
+}
+
+img#iconeuser {
+	height: 40px;
+	width: 40px;
+}
+
+/* Navegação */
+
+header nav {
+
+	font-family: 'Libre Baskerville', serif;
+	font-size: 25px;
+	text-align: center;
+	padding: 0px;
+	border-top: solid #DAEBF9 10px;
+	border-bottom: solid #DAEBF9 10px;
+	margin: 10px 0px 0px 0px;
+	height: 80px;
+
+}
+
+header nav ul li a {display:block; padding: 5px;} 
+
+header nav ul {display: inline; margin:0px; float: left; padding: 0px; z-index: 1;}
+
+header nav ul li {display: inline-block; margin:5px; padding: 5px;}
+
+/* Iniciar Subtitulos Ocultos (display: none) */
+header nav ul li ul {position: absolute; width: 200px; display: none; margin:0px; float: left; padding: 5px; background-color: #FFFAFA;} 
+header nav ul li ul li {display: block; margin:0px; padding: 5px;}
+
+header nav ul li:hover ul {display: block;} /* Tornar SubTitulos Visiveis ao passar o mouse (:hover) */
+
+header nav #nameUser { font-size: 12px; text-align: right;}
+
+a:hover,
+a:active,
+a:visited,
+a:link { text-decoration: none; }
